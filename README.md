@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm welikeapple
 
-<!--
-**welikeapple/welikeapple** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI-assisted developer exploring **agentic coding**, **Agent Skills**, **MCP servers**, and **developer tooling**.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently exploring AI coding agents, Agent Skills, and the Model Context Protocol (MCP)
+- Building small, practical developer tools and sharing them in public
+- Learning in public: new open-source projects are on the way
+- Open to collaboration on developer tooling and automation
+
+## Interests
+
+- AI-assisted development and agent workflows
+- Developer tooling, CLI utilities, and automation
+- Open-source experiments
+
+---
+
+Thanks for visiting!
